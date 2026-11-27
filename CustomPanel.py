@@ -205,3 +205,16 @@ class CustomPanelWidget(CustomPanelV2Widget):
 
 class CustomPanelLogic(CustomPanelV2Logic):
     pass
+
+from slicer.ScriptedLoadableModule import ScriptedLoadableModuleTest
+
+
+class CustomPanelTest(ScriptedLoadableModuleTest):
+    def runTest(self):
+        self.setUp()
+        self.test_module_loads()
+
+    def test_module_loads(self):
+        self.delayDisplay("Checking the module loaded")
+        self.assertTrue(hasattr(slicer.modules, "custompanel"))
+        self.delayDisplay("Test passed")

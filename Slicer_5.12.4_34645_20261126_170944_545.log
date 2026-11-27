@@ -97,3 +97,66 @@ Test case class not found: CustomPanel.CustomPanelTest
 [INFO][Stream] 26.11.2026 17:22:55 [] (unknown:0) -
 [INFO][Stream] 26.11.2026 17:22:55 [] (unknown:0) -
 [CRITICAL][Stream] 26.11.2026 17:22:55 [] (unknown:0) - PythonQt: QObject::connect() signal 'collapsedChanged(bool)' does not exist on ctkCollapsibleButton
+[INFO][Stream] 26.11.2026 18:15:51 [] (unknown:0) -
+[INFO][Stream] 26.11.2026 18:15:51 [] (unknown:0) -
+[INFO][Stream] 26.11.2026 18:15:51 [] (unknown:0) -
+[INFO][Stream] 26.11.2026 18:15:51 [] (unknown:0) - ------------------------------
+[INFO][Stream] 26.11.2026 18:15:51 [] (unknown:0) - Reloading module: CustomPanel
+[INFO][Stream] 26.11.2026 18:15:51 [] (unknown:0) - ------------------------------
+[INFO][Stream] 26.11.2026 18:15:51 [] (unknown:0) -
+[INFO][Stream] 26.11.2026 18:15:51 [] (unknown:0) -
+[INFO][Stream] 26.11.2026 18:15:51 [] (unknown:0) -
+[CRITICAL][Stream] 26.11.2026 18:15:51 [] (unknown:0) - PythonQt: QObject::connect() signal 'collapsedChanged(bool)' does not exist on ctkCollapsibleButton
+[ERROR][Python] 26.11.2026 18:15:51 [Python] (C:\Users/stella/AppData/Local/slicer.org/3D Slicer 5.12.4/bin/Python\slicer\util.py:3335) - Reload and Test failed.
+
+Test case class not found: CustomPanel.CustomPanelTest
+[CRITICAL][Stream] 26.11.2026 18:34:15 [] (unknown:0) - Traceback (most recent call last):
+[CRITICAL][Stream] 26.11.2026 18:34:15 [] (unknown:0) -   File "C:\Users/stella/AppData/Local/slicer.org/3D Slicer 5.12.4/bin/Python\slicer\ScriptedLoadableModule.py", line 78, in runTest
+[CRITICAL][Stream] 26.11.2026 18:34:15 [] (unknown:0) -     TestCaseClass = getattr(module, className)
+[CRITICAL][Stream] 26.11.2026 18:34:15 [] (unknown:0) -                     ^^^^^^^^^^^^^^^^^^^^^^^^^^
+[CRITICAL][Stream] 26.11.2026 18:34:15 [] (unknown:0) - AttributeError: module 'CustomPanel' has no attribute 'CustomPanelTest'. Did you mean: 'CustomPanel'?
+[CRITICAL][Stream] 26.11.2026 18:34:15 [] (unknown:0) -
+[CRITICAL][Stream] 26.11.2026 18:34:15 [] (unknown:0) - During handling of the above exception, another exception occurred:
+[CRITICAL][Stream] 26.11.2026 18:34:15 [] (unknown:0) -
+[CRITICAL][Stream] 26.11.2026 18:34:15 [] (unknown:0) - Traceback (most recent call last):
+[CRITICAL][Stream] 26.11.2026 18:34:15 [] (unknown:0) -   File "C:\Users/stella/AppData/Local/slicer.org/3D Slicer 5.12.4/bin/Python\slicer\ScriptedLoadableModule.py", line 269, in onReloadAndTest
+[CRITICAL][Stream] 26.11.2026 18:34:15 [] (unknown:0) -     test(msec=int(slicer.app.userSettings().value("Developer/SelfTestDisplayMessageDelay")), **kwargs)
+[CRITICAL][Stream] 26.11.2026 18:34:15 [] (unknown:0) -   File "C:\Users/stella/AppData/Local/slicer.org/3D Slicer 5.12.4/bin/Python\slicer\ScriptedLoadableModule.py", line 81, in runTest
+[CRITICAL][Stream] 26.11.2026 18:34:15 [] (unknown:0) -     raise AssertionError(f"Test case class not found: {self.__module__}.{className} ")
+[CRITICAL][Stream] 26.11.2026 18:34:15 [] (unknown:0) - AssertionError: Test case class not found: CustomPanel.CustomPanelTest
+[INFO][Stream] 26.11.2026 18:34:17 [] (unknown:0) - C:/Users/stella/Documents/GitHub/AMPLIFAI-slicer-module/CustomPanel.py
+[INFO][Stream] 26.11.2026 18:34:17 [] (unknown:0) - has test class: False
+[INFO][Stream] 26.11.2026 18:37:29 [] (unknown:0) -
+[INFO][Stream] 26.11.2026 18:37:29 [] (unknown:0) -
+[INFO][Stream] 26.11.2026 18:37:29 [] (unknown:0) -
+[INFO][Stream] 26.11.2026 18:37:29 [] (unknown:0) - ------------------------------
+[INFO][Stream] 26.11.2026 18:37:29 [] (unknown:0) - Reloading module: CustomPanel
+[INFO][Stream] 26.11.2026 18:37:29 [] (unknown:0) - ------------------------------
+[INFO][Stream] 26.11.2026 18:37:29 [] (unknown:0) -
+[INFO][Stream] 26.11.2026 18:37:29 [] (unknown:0) -
+[INFO][Stream] 26.11.2026 18:37:29 [] (unknown:0) -
+[CRITICAL][Stream] 26.11.2026 18:37:29 [] (unknown:0) - PythonQt: QObject::connect() signal 'collapsedChanged(bool)' does not exist on ctkCollapsibleButton
+[INFO][Stream] 26.11.2026 19:19:04 [] (unknown:0) -
+[INFO][Stream] 26.11.2026 19:19:04 [] (unknown:0) -
+[INFO][Stream] 26.11.2026 19:19:04 [] (unknown:0) -
+[INFO][Stream] 26.11.2026 19:19:04 [] (unknown:0) - ------------------------------
+[INFO][Stream] 26.11.2026 19:19:04 [] (unknown:0) - Reloading module: CustomPanel
+[INFO][Stream] 26.11.2026 19:19:04 [] (unknown:0) - ------------------------------
+[INFO][Stream] 26.11.2026 19:19:04 [] (unknown:0) -
+[INFO][Stream] 26.11.2026 19:19:04 [] (unknown:0) -
+[INFO][Stream] 26.11.2026 19:19:04 [] (unknown:0) -
+[CRITICAL][Stream] 26.11.2026 19:19:04 [] (unknown:0) - PythonQt: QObject::connect() signal 'collapsedChanged(bool)' does not exist on ctkCollapsibleButton
+[INFO][Stream] 26.11.2026 19:19:22 [] (unknown:0) - C:/Users/stella/Documents/GitHub/AMPLIFAI-slicer-module/CustomPanel.py
+[INFO][Stream] 26.11.2026 19:19:22 [] (unknown:0) - has test class: True
+[INFO][Stream] 26.11.2026 19:19:26 [] (unknown:0) -
+[INFO][Stream] 26.11.2026 19:19:26 [] (unknown:0) -
+[INFO][Stream] 26.11.2026 19:19:26 [] (unknown:0) -
+[INFO][Stream] 26.11.2026 19:19:26 [] (unknown:0) - ------------------------------
+[INFO][Stream] 26.11.2026 19:19:26 [] (unknown:0) - Reloading module: CustomPanel
+[INFO][Stream] 26.11.2026 19:19:26 [] (unknown:0) - ------------------------------
+[INFO][Stream] 26.11.2026 19:19:26 [] (unknown:0) -
+[INFO][Stream] 26.11.2026 19:19:26 [] (unknown:0) -
+[INFO][Stream] 26.11.2026 19:19:26 [] (unknown:0) -
+[CRITICAL][Stream] 26.11.2026 19:19:26 [] (unknown:0) - PythonQt: QObject::connect() signal 'collapsedChanged(bool)' does not exist on ctkCollapsibleButton
+[INFO][Python] 26.11.2026 19:19:26 [Python] (C:\Users/stella/AppData/Local/slicer.org/3D Slicer 5.12.4/bin/Python\slicer\util.py:3203) - Checking the module loaded
+[INFO][Python] 26.11.2026 19:19:27 [Python] (C:\Users/stella/AppData/Local/slicer.org/3D Slicer 5.12.4/bin/Python\slicer\util.py:3203) - Test passed

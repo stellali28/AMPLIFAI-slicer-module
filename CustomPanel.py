@@ -206,8 +206,8 @@ class CustomPanelWidget(CustomPanelV2Widget):
 class CustomPanelLogic(CustomPanelV2Logic):
     pass
 
-from slicer.ScriptedLoadableModule import ScriptedLoadableModuleTest
 
+from slicer.ScriptedLoadableModule import ScriptedLoadableModuleTest
 
 class CustomPanelTest(ScriptedLoadableModuleTest):
     def runTest(self):

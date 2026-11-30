@@ -160,3 +160,4 @@ Test case class not found: CustomPanel.CustomPanelTest
 [CRITICAL][Stream] 26.11.2026 19:19:26 [] (unknown:0) - PythonQt: QObject::connect() signal 'collapsedChanged(bool)' does not exist on ctkCollapsibleButton
 [INFO][Python] 26.11.2026 19:19:26 [Python] (C:\Users/stella/AppData/Local/slicer.org/3D Slicer 5.12.4/bin/Python\slicer\util.py:3203) - Checking the module loaded
 [INFO][Python] 26.11.2026 19:19:27 [Python] (C:\Users/stella/AppData/Local/slicer.org/3D Slicer 5.12.4/bin/Python\slicer\util.py:3203) - Test passed
+[DEBUG][Qt] 26.11.2026 22:48:23 [] (unknown:0) - Switch to module:  ""

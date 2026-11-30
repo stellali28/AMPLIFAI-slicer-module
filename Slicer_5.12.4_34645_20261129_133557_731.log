@@ -1,0 +1,37 @@
+[DEBUG][Qt] 29.11.2026 13:35:57 [] (unknown:0) - Session start time .......: 20261129_133557
+[DEBUG][Qt] 29.11.2026 13:35:57 [] (unknown:0) - Slicer version ...........: 5.12.4 (revision 34645 / 4e21c19) win-amd64 - installed release
+[DEBUG][Qt] 29.11.2026 13:35:57 [] (unknown:0) - Operating system .........: Windows /  Professional / (Build 26200, Code Page 65001) - 64-bit
+[DEBUG][Qt] 29.11.2026 13:35:57 [] (unknown:0) - Memory ...................: 32243 MB physical, 44019 MB virtual
+[DEBUG][Qt] 29.11.2026 13:35:57 [] (unknown:0) - CPU ......................: GenuineIntel , 8 cores, 8 logical processors
+[DEBUG][Qt] 29.11.2026 13:35:57 [] (unknown:0) - VTK configuration ........: OpenGL2 rendering, TBB threading
+[DEBUG][Qt] 29.11.2026 13:35:57 [] (unknown:0) - Qt configuration .........: version 5.15.2, with SSL, requested OpenGL 3.2 (core profile)
+[DEBUG][Qt] 29.11.2026 13:35:57 [] (unknown:0) - DCMTK configuration ......: version 3.7.0, no SSL
+[DEBUG][Qt] 29.11.2026 13:35:57 [] (unknown:0) - Internationalization .....: disabled, language=
+[DEBUG][Qt] 29.11.2026 13:35:57 [] (unknown:0) - Developer mode ...........: enabled
+[DEBUG][Qt] 29.11.2026 13:35:57 [] (unknown:0) - Application path .........: C:/Users/stella/AppData/Local/slicer.org/3D Slicer 5.12.4/bin
+[DEBUG][Qt] 29.11.2026 13:35:57 [] (unknown:0) - Additional module paths ..: (none)
+[INFO][Stream] 29.11.2026 13:35:58 [] (unknown:0) -
+[DEBUG][Python] 29.11.2026 13:36:14 [Python] (C:\Users\stella\AppData\Local\slicer.org\3D Slicer 5.12.4\lib\Slicer-5.12\qt-scripted-modules\SubjectHierarchyPlugins\AbstractScriptedSubjectHierarchyPlugin.py:40) - Scripted subject hierarchy plugin registered: SegmentEditor
+[DEBUG][Python] 29.11.2026 13:36:14 [Python] (C:\Users\stella\AppData\Local\slicer.org\3D Slicer 5.12.4\lib\Slicer-5.12\qt-scripted-modules\SubjectHierarchyPlugins\AbstractScriptedSubjectHierarchyPlugin.py:40) - Scripted subject hierarchy plugin registered: SegmentStatistics
+[DEBUG][Qt] 29.11.2026 13:36:14 [] (unknown:0) - Switch to module:  "Welcome"
+[DEBUG][Qt] 29.11.2026 14:19:48 [] (unknown:0) - Switch to module:  "CustomPanel"
+[WARNING][VTK] 29.11.2026 14:19:48 [vtkMRMLLayoutNode (0000029AF9DC7160)] (vtkMRMLLayoutNode.cxx:259) - Can't find layout:502
+[WARNING][VTK] 29.11.2026 14:19:48 [vtkMRMLLayoutNode (0000029AF9DC7160)] (vtkMRMLLayoutNode.cxx:259) - Can't find layout:503
+[WARNING][VTK] 29.11.2026 14:19:48 [vtkMRMLLayoutNode (0000029AF9DC7160)] (vtkMRMLLayoutNode.cxx:259) - Can't find layout:504
+[CRITICAL][Stream] 29.11.2026 14:19:49 [] (unknown:0) - PythonQt: QObject::connect() signal 'collapsedChanged(bool)' does not exist on ctkCollapsibleButton
+[INFO][Stream] 29.11.2026 15:03:52 [] (unknown:0) -
+[INFO][Stream] 29.11.2026 15:03:52 [] (unknown:0) -
+[INFO][Stream] 29.11.2026 15:03:52 [] (unknown:0) -
+[INFO][Stream] 29.11.2026 15:03:52 [] (unknown:0) - ------------------------------
+[INFO][Stream] 29.11.2026 15:03:52 [] (unknown:0) - Reloading module: CustomPanel
+[INFO][Stream] 29.11.2026 15:03:52 [] (unknown:0) - ------------------------------
+[INFO][Stream] 29.11.2026 15:03:52 [] (unknown:0) -
+[INFO][Stream] 29.11.2026 15:03:52 [] (unknown:0) -
+[INFO][Stream] 29.11.2026 15:03:52 [] (unknown:0) -
+[CRITICAL][Stream] 29.11.2026 15:03:52 [] (unknown:0) - PythonQt: QObject::connect() signal 'collapsedChanged(bool)' does not exist on ctkCollapsibleButton
+[DEBUG][Qt] 29.11.2026 18:01:16 [] (unknown:0) - "Volume" Reader has successfully read the file "C:\\Users\\stella\\Documents\\AMPLIFAI-test\\ct\\CASE00001\\CASE00001_0.nii.gz" "[0.17s]"
+[DEBUG][Qt] 29.11.2026 18:01:16 [] (unknown:0) - "Volume" Reader has successfully read the file "C:\\Users\\stella\\Documents\\AMPLIFAI-test\\ct\\CASE00001\\CASE00001_1.nii.gz" "[0.09s]"
+[DEBUG][Qt] 29.11.2026 18:01:17 [] (unknown:0) - "Volume" Reader has successfully read the file "C:\\Users\\stella\\Documents\\AMPLIFAI-test\\ct\\CASE00001\\CASE00001_2.nii.gz" "[0.09s]"
+[DEBUG][Qt] 29.11.2026 18:01:17 [] (unknown:0) - "Volume" Reader has successfully read the file "C:\\Users\\stella\\Documents\\AMPLIFAI-test\\ct\\CASE00001\\CASE00001_3.nii.gz" "[0.09s]"
+[INFO][Python] 29.11.2026 18:25:35 [Python] (C:\Users/stella/AppData/Local/slicer.org/3D Slicer 5.12.4/bin/Python\slicer\util.py:3335) - Final save completed for CASE00001.
+[INFO][Python] 29.11.2026 18:35:42 [Python] (C:\Users/stella/AppData/Local/slicer.org/3D Slicer 5.12.4/bin/Python\slicer\util.py:3335) - Final save completed for CASE00001.

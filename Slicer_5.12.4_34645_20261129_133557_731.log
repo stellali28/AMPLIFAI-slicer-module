@@ -35,3 +35,4 @@
 [DEBUG][Qt] 29.11.2026 18:01:17 [] (unknown:0) - "Volume" Reader has successfully read the file "C:\\Users\\stella\\Documents\\AMPLIFAI-test\\ct\\CASE00001\\CASE00001_3.nii.gz" "[0.09s]"
 [INFO][Python] 29.11.2026 18:25:35 [Python] (C:\Users/stella/AppData/Local/slicer.org/3D Slicer 5.12.4/bin/Python\slicer\util.py:3335) - Final save completed for CASE00001.
 [INFO][Python] 29.11.2026 18:35:42 [Python] (C:\Users/stella/AppData/Local/slicer.org/3D Slicer 5.12.4/bin/Python\slicer\util.py:3335) - Final save completed for CASE00001.
+[DEBUG][Qt] 30.11.2026 13:57:44 [] (unknown:0) - Switch to module:  ""

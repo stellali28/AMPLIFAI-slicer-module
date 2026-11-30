@@ -22,9 +22,9 @@ pydicom is a general-purpose DICOM framework concerned with reading and writing 
 import config
 
 ROWS, COLS = 480, 640          # image height, width in pixels
-MM_PER_PIXEL = 0.1             # so the image is 48 mm deep, 64 mm wide
+MM_PER_PIXEL = 0.1             
 N_PATIENTS = 8
-IMAGES_PER_PATIENT = 5         # "always take 5 images" from the notes
+IMAGES_PER_PATIENT = 5         # 5 images per patient 
 QUALITY_CHOICES = ["good", "good", "good", "cropped", "dark", "oblique"]
 
 

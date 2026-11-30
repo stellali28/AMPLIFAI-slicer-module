@@ -1,17 +1,5 @@
 """
-STEP 3: Hand images out to the readers.
-
-Run:   python step3_distribute.py      (run it as often as you like)
-
-Rules (from the 11/18 meeting):
-  * Every usable image in the pool goes to ONE reader.
-  * A reader gets BATCH_SIZE (25) images at a time, copied into staging/<reader>/.
-  * Whenever a reader has fewer than REFILL_THRESHOLD (5) images left, they get the
-    next 25. So nobody's folder runs dry.
-  * Images are handed out oldest-first (the order they were ingested).
-
-assignments.csv records every hand-out: image_id, reader, batch number, status.
-status is "assigned" until the reader saves a score, then "done" (see scoring.py).
+Distribute images to reader(s).
 """
 import shutil
 from datetime import datetime
@@ -57,7 +45,7 @@ def distribute(force=False):
         now = datetime.now().isoformat(timespec="seconds")
 
         for row in batch:
-            # Copy (not move) so the inbox keeps the original.
+            # copy
             shutil.copy2(config.INBOX / row["file_name"], reader_folder / f"{row['image_id']}.dcm")
             assignments.append({
                 "image_id": row["image_id"], "reader": reader, "batch": batch_no,

@@ -1,15 +1,8 @@
 """
-STEP 2: Look in the inbox and add every new image to the pool (image_pool.csv).
+Look in the inbox and add every new image to the pool (image_pool.csv).
 
-Run:   python step2_ingest.py        (safe to run again; it only adds NEW files)
-
-"Ingest" = read each DICOM's header (not the pixels) and write one row per image:
-    image_id, file name, accession number, patient key, manufacturer, mm per pixel ...
-Cine loops (more than one frame) and non-ultrasound files are kept in the pool but
-marked status=excluded with a reason, so you can see what was skipped and why.
-
-When the real VNA code exists, it only has to put DICOM files into config.INBOX.
-Nothing in this script needs to change.
+Ingest: read each DICOM's header (not the pixels) and write one row per image:
+    (image_id, file name, accession number, patient key, manufacturer, mm per pixel)
 """
 import hashlib
 
@@ -44,7 +37,7 @@ def mm_per_pixel(ds):
         region = regions[0]
         if region.get("PhysicalUnitsXDirection") == 3:   # 3 cm
             return round(float(region.PhysicalDeltaX) * 10, 4)
-    return ""                                            # unknown -> measurements stay in pixels
+    return ""       # unknown -> measurements stay in pixels
 
 
 def read_one(path):
@@ -61,8 +54,6 @@ def read_one(path):
         "image_id": short_id(str(ds.SOPInstanceUID)),
         "file_name": path.name,
         "accession_number": ds.get("AccessionNumber", ""),
-        # TODO (ask Ofure / README_DEID): real PatientIDs are PHI. Replace this with the
-        # de-identified patient code the lab uses before anything leaves the GPU computer.
         "patient_key": ds.get("PatientID", ""),
         "manufacturer": manufacturer_group(str(ds.get("Manufacturer", ""))),
         "model": ds.get("ManufacturerModelName", ""),
@@ -87,7 +78,7 @@ def main():
             continue                         # already in the pool
         try:
             row = read_one(path)
-        except Exception as error:           # corrupt or not a DICOM
+        except Exception as error:           # not a DICOM
             print(f"  could not read {path.name}: {error}")
             continue
         if row["image_id"] in known_ids:

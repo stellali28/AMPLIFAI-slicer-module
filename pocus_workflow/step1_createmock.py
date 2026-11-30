@@ -32,8 +32,8 @@ QUALITY_CHOICES = ["good", "good", "good", "cropped", "dark", "oblique"]
 def draw_thigh(rng, quality):
     img = np.zeros((ROWS, COLS), dtype=np.float32)
     x = np.arange(COLS)
-    y = np.arange(ROWS)[:, None]                               # column vector of row numbers    
-    img[(y >= 0) & (y < (60 * x))] = 50                             # make gray image
+    y = np.arange(ROWS)[:, None]                       # column vector of row numbers    
+    img[(y >= 0) & (y < (60 * x))] = 50                # make gray image
  
     # add ultrasound grain 
     img *= np.random.default_rng(rng.randint(0, 10**6)).gamma(4.0, 0.25, img.shape)
@@ -45,7 +45,8 @@ def draw_thigh(rng, quality):
     rf = rng.randint(90, 150)
     vi = rng.randint(70, 120)
 
-    mm_measurement = {"fat_mm": 14 * MM_PER_PIXEL, "rf_mm": 15* MM_PER_PIXEL, "vi_mm": 10 * MM_PER_PIXEL} # vi = Ventricular Index
+    # vi = Ventricular Index
+    mm_measurement = {"fat_mm": fat * MM_PER_PIXEL, "rf_mm": rf * MM_PER_PIXEL, "vi_mm": vi * MM_PER_PIXEL} 
     return np.clip(img, 0, 255).astype(np.uint8), mm_measurement
 
 
